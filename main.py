@@ -6,3 +6,4 @@ print("4. opción 4")
 
 while True:
     input("Escoja Opción")
+    print("Nueva línea")
